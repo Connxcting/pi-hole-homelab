@@ -1,2 +1,18 @@
-# pi-hole-homelab
-Raspberry Pi 5 homelab running Pi-hole for network-wide DNS filtering across ~20 devices. NVMe boot drive, static IP, official install script.
+# Pi-hole Homelab — Network-Wide DNS Filtering
+
+A Raspberry Pi 5 running Pi-hole as a network-wide DNS sinkhole, filtering ads and trackers for ~20 devices on a home LAN. The Pi boots from NVMe storage, with a separate external drive for personal data.
+
+## Hardware
+
+| Component | Role |
+|---|---|
+| Raspberry Pi 5 | Host |
+| NVMe SSD | Boot drive (OS + Pi-hole) |
+| External storage | Personal data (photos, media) — not part of the Pi-hole stack |
+
+## Software
+
+- **OS:** Raspberry Pi OS (latest, flashed via Raspberry Pi Imager)
+- **Pi-hole:** installed via the official script:
+  ```bash
+  curl -sSL https://install.pi-hole.net | bash
